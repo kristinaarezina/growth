@@ -41,7 +41,7 @@ const App = () => {
             {/* Navigation Bar */}
             <header className="bg-white shadow sticky top-0 z-20">
                 <div className="w-full px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
-                    <h1 className="text-2xl font-extrabold text-indigo-600">Goal Gate</h1>
+                    <h1 className="text-2xl font-extrabold text-indigo-600">Goal Tracking</h1>
                     <div className="flex space-x-3">
                          <button 
                             onClick={() => setCurrentView({ name: 'detail', id: MOCK_PROJECT.id, data: currentProjectData })}
